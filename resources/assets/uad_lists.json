@@ -29390,7 +29390,7 @@
   },
   "com.google.android.ext.shared": {
     "list": "Aosp",
-    "description": "Android Shared Library.\nMaybe people thinking it's safe to remove or it's useless because it's empty.\nbut it cause bootloop on my miui 14.",
+    "description": "Androidの共有ライブラリ。\n中身が空なので、安全に削除できる、あるいは不要だと思う人もいるかもしれません。\nしかし、筆者のMIUI 14環境では削除すると起動ループが発生しました。",
     "dependencies": [],
     "neededBy": [],
     "labels": [],
