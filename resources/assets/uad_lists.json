@@ -1,7 +1,7 @@
 {
   "org.lineageos.jelly": {
     "list": "Oem",
-    "description": "LineageOS Browser App, based on chromium.\nSafe to remove if you don't need it or have replaced it with another app.\nOtherwise there will be no browser app on your device.",
+    "description": "ChromiumをベースにしたLineageOSのブラウザアプリ。\n不要な場合や、別のアプリに置き換えている場合は安全に削除できます。\nそれ以外の場合、端末にブラウザアプリがなくなります。",
     "dependencies": [],
     "neededBy": [],
     "labels": [],
@@ -9,7 +9,7 @@
   },
     "com.cyanogenmod.filemanager": {
     "list": "Oem",
-    "description": "Cyanogenmod file manager, safe to remove if you use another one.",
+    "description": "CyanogenModのファイル管理アプリ。別のファイル管理アプリを使用している場合は、安全に削除できます。",
     "dependencies": [],
     "neededBy": [],
     "labels": [],
@@ -17,7 +17,7 @@
   },
     "android.ext.shared": {
     "list": "Aosp",
-    "description": "Android Shared Library, removing may cause a bootloop.",
+    "description": "Androidの共有ライブラリ。削除すると起動ループに陥る可能性があります。",
     "dependencies": [],
     "neededBy": [],
     "labels": [],
@@ -25,7 +25,7 @@
   },
   "com.google.android.wearable.pixel.aspen": {
     "list": "Oem",
-    "description": "Fitbit's Connected Fitness feature for the Pixel Watch. Can be safely removed if you don't need/use it.",
+    "description": "Pixel Watch向けのFitbitのConnected Fitness機能。不要な場合や使用していない場合は安全に削除できます。",
     "dependencies": [],
     "neededBy": [],
     "labels": [],
@@ -33,7 +33,7 @@
   },
   "org.lineageos.recorder": {
     "list": "Oem",
-    "description": "LineageOS Voice Recorder App.\nSafe to remove if you don't need it or have replaced it with another app.",
+    "description": "LineageOSの音声録音アプリ。\n不要な場合や、別のアプリに置き換えている場合は安全に削除できます。",
     "dependencies": [],
     "neededBy": [],
     "labels": [],
@@ -41,7 +41,7 @@
   },
   "org.lineageos.aperture": {
     "list": "Oem",
-    "description": "LineageOS Camera App.\nSafe to remove if you've replaced it with another app.\nOtherwise there will be no camera app on your device.",
+    "description": "LineageOSのカメラアプリ。\n別のアプリに置き換えている場合は安全に削除できます。\nそれ以外の場合、端末にカメラアプリがなくなります。",
     "dependencies": [],
     "neededBy": [],
     "labels": [],
@@ -49,7 +49,7 @@
   },
   "org.lineageos.etar": {
     "list": "Oem",
-    "description": "LineageOS Calendar App.\nSafe to remove if you've replaced it with another app.\nOtherwise there will be no calendar app on your device.",
+    "description": "LineageOSのカレンダーアプリ。\n別のアプリに置き換えている場合は安全に削除できます。",
     "dependencies": [],
     "neededBy": [],
     "labels": [],
@@ -57,7 +57,7 @@
   },
   "org.lineageos.glimpse": {
     "list": "Oem",
-    "description": "LineageOS Gallery App.\nSafe to remove if you've replaced it with another app.\nOtherwise there will be no gallery app on your device.",
+    "description": "LineageOSのギャラリーアプリ。\n別のアプリに置き換えている場合は安全に削除できます。",
     "dependencies": [],
     "neededBy": [],
     "labels": [],
@@ -65,7 +65,7 @@
   },
   "org.lineageos.twelve": {
     "list": "Oem",
-    "description": "LineageOS Music App.\nSafe to remove if you don't need it or have replaced it with another app.",
+    "description": "LineageOSの音楽アプリ。\n不要な場合や、別のアプリに置き換えている場合は安全に削除できます。",
     "dependencies": [],
     "neededBy": [],
     "labels": [],
@@ -73,7 +73,7 @@
   },
   "org.lineageos.camelot": {
     "list": "Oem",
-    "description": "LineageOS PDF Viewer App.\nSafe to remove if you don't need it or have replaced it with another app.",
+    "description": "LineageOSのPDFビューアーアプリ。\n不要な場合や、別のアプリに置き換えている場合は安全に削除できます。",
     "dependencies": [],
     "neededBy": [],
     "labels": [],
